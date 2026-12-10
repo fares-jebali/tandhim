@@ -26,7 +26,7 @@ LLM extraction from Darija chat messages with **95 % precision** on a real test 
 
 In my engineering program, important information is scattered everywhere:
 
-- **a Messenger group chat** with 100+ students, written mostly in **Tunisian Darija** (Arabic written in Latin letters, mixed with French), where a session moved to next Tuesday is buried between memes and "ok merci";
+- **a Messenger group chat** with 70+ students, written mostly in **Tunisian Darija** (Arabic written in Latin letters, mixed with French), where a session moved to next Tuesday is buried between memes and "ok merci";
 - **emails** from teachers and the administration, on two Google accounts;
 - **Google Classroom** announcements and assignments, and shared **Google Drive** folders;
 - a **timetable that alternates between "A" and "B" weeks**, an academic calendar with exam periods and holidays, and frequent last-minute changes (cancelled, postponed, online or make-up sessions, room changes).
