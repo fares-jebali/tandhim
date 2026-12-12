@@ -13,7 +13,7 @@
 [Version française](README.fr.md)
 
 **Highlights** · Next.js 16 + TypeScript monorepo, SQLite, self-hosted on a 4 GB home server ·
-LLM extraction from Darija chat messages with **95 % precision** on a real test set ·
+LLM extraction from Darija chat messages with **95 % precision** on 32 hand-labelled cases (21 real) ·
 233 unit tests and CI · [try the demo](#try-it-demo-mode) in two commands, no account needed
 
 <img src="docs/captures/iphone-demo.gif" alt="Tandhim on an iPhone: today screen, week timetable, to-do list, task details and projects" width="300">
