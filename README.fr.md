@@ -9,7 +9,7 @@
 [English version](README.md)
 
 **En bref** · monorepo Next.js 16 + TypeScript, SQLite, auto-hébergé sur un serveur maison de 4 Go ·
-extraction par LLM de messages en darija avec **95 % de précision** sur un vrai jeu de test ·
+extraction par LLM de messages en darija avec **95 % de précision** sur 32 cas annotés à la main (21 réels) ·
 233 tests unitaires et CI · [essayer la démo](#essayer-mode-démo) en deux commandes, sans compte
 
 <img src="docs/captures/iphone-demo.gif" alt="Tandhim sur iPhone : écran Aujourd'hui, emploi du temps, tâches, détail d'une tâche et projets" width="300">
