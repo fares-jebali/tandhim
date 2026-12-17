@@ -4,7 +4,7 @@
 
 **A self-hosted study organizer that reads my class group chat (in Tunisian Darija), my emails, Google Classroom and Drive — and turns them into a single, reliable to-do list and timetable.**
 
-[![CI](https://github.com/faressjebali/tandhim/actions/workflows/ci.yml/badge.svg)](https://github.com/faressjebali/tandhim/actions/workflows/ci.yml)
+[![CI](https://github.com/fares-jebali/tandhim/actions/workflows/ci.yml/badge.svg)](https://github.com/fares-jebali/tandhim/actions/workflows/ci.yml)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black)
 ![SQLite](https://img.shields.io/badge/SQLite-Drizzle-003b57)

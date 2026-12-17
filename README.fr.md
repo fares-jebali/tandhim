@@ -4,7 +4,7 @@
 
 **Une app d'organisation des études, auto-hébergée, qui lit la discussion Messenger de ma filière (en darija), mes mails, Google Classroom et Drive, et en fait une seule liste de tâches et un emploi du temps fiables.**
 
-[![CI](https://github.com/faressjebali/tandhim/actions/workflows/ci.yml/badge.svg)](https://github.com/faressjebali/tandhim/actions/workflows/ci.yml)
+[![CI](https://github.com/fares-jebali/tandhim/actions/workflows/ci.yml/badge.svg)](https://github.com/fares-jebali/tandhim/actions/workflows/ci.yml)
 
 [English version](README.md)
 
